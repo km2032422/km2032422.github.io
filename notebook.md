@@ -656,9 +656,35 @@ As in Snap!, if the condition (size) > 15 is true, the code inside the if statem
 
 
 
+The definition for a reporter looks much like the definition for a command except that it includes a RETURN (like report). For example, this definition <img width="501" height="187" alt="square-roots-definition" src="https://github.com/user-attachments/assets/d25f22d8-e794-4465-8893-701e358cd0dd" /> would be written as 
+PROCEDURE squareRoots(number)
+{
+    positiveRoot ← sqrt(number)
+    RETURN([positiveRoot, -1 * positiveRoot])
+}
+ or square roots of (number) {script variables (positive root), set (positive root) to ((sqrt) of (number))), report (list (positive root) (() - positive root))
+As with report in Snap!, when a RETURN statement is executed, the flow of control returns to the place in your code where the procedure was called, and the procedure returns the value of the expression inside the RETURN command or report block.
 
 
 
+The conditional expression <img width="215" height="159" alt="ge-ifelse-no-hat" src="https://github.com/user-attachments/assets/214c93f6-7299-449b-ae39-789eeb402892" /> would be written as 
+IF(a > b)
+{
+    RETURN(true)
+}
+ELSE
+{
+    RETURN(a = b)
+}
+ or IF(a > b)
+{
+    RETURN(true)
+}
+ELSE
+{
+    RETURN(a = b)
+}
+As in Snap!, if the condition a > b is true, the code in first block of statements runs; if it is false, the code in second block of statements runs.
 
 
 

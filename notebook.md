@@ -284,10 +284,10 @@ A software library is a collection of procedures that can be used in programs.
 </details>
 
 
-
-
-
-
+<details><
+<summary>APIs</summary>
+An application program interface (API) documents what a programmer needs to know about using a library: it's a description of each procedure's purpose, inputs, and outputs (but not its algorithms).
+</details>
 
 
 

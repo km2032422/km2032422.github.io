@@ -278,9 +278,10 @@ You've already learned the word index for the position of an element in a list. 
 </details>
 
 
-
-
-
+<details>
+<summary>Software Library</summary>
+A software library is a collection of procedures that can be used in programs.
+</details>
 
 
 

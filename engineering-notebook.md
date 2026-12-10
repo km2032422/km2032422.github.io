@@ -5,6 +5,10 @@
 - [Day 2](#day-2)
 - [Day 3](#day-3)
 - [Day 4](#day-4)
+- [Day 5](#day-5)
+- [Day 6](#day-6)
+- [Day 7](#day-7)
+- [Day 8](#day-8)
 
 **Instructions:** Document your work each class. Use the guiding questions and examples that apply to what you did that day. Include pictures, sketches, measurements, or screenshots when helpful.
 

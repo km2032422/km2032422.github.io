@@ -134,9 +134,13 @@ Reflection: I learnt how to convert the mm to cm and so I could turn this to the
 
 
 ### 5. What did you learn, and what comes next?
-- I learned how to fix measurements and actually scaling something up as a accurate model
 
----------
+Today I learned how to fix measurements and actually scaling something up as a accurate model
+
+We did an assignment to learn scaling.
+
+
+--------
 
 ## Day 4
 

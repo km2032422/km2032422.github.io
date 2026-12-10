@@ -142,3 +142,76 @@ My goal for today was to fix any of our existing bots problems so we can race no
 
 I worked on fixing the tire by disassembling a portion of our bot to fix the issue which I later discovered was through unconnection
 
+That is pretty much all we did today because we were preparing for the race as of now
+
+---------
+
+## Day 5 
+
+- Date: 12/2/26
+
+We finally did the race to race our bots in the race course. At least half this class was remaking the course and fixing any last changes like making sure our bot can drift.
+
+
+Our race is now complete and I finished around 20 seconds and our plan on drifting sort of worked but it stalled time a lot.
+
+With this project wrapped up I can now say we are finished with Robo Rally and I will be making a Robo Rally reflection page so we can see what I learned. (Update: It is there now).
+
+----------
+
+## Day 6
+
+- Date: 12/4/26
+
+Today we are doing an Autonomous coding skills as a vex project which is pretty simple 
+
+Nothing crazy today considering we finished our main project of the quarter.
+
+-----------
+
+## Day 7
+
+Date: 12/6/26
+
+Today was just a missing work class
+
+----------
+
+## Day 8
+
+Date: 12/8/26
+
+Another missing work class 
+
+But semester exams are coming so that might be something I need to study for.
+
+---------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
